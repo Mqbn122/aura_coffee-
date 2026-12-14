@@ -1,0 +1,8 @@
+venv/
+venv_*/
+__pycache__/
+*.pyc
+db.sqlite3*
+.env
+Dockerfile
+entrypoint.sh

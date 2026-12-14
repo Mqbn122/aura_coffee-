@@ -1,0 +1,13 @@
+{
+  "Servers": {
+    "1": {
+      "Name": "AURA COFFEE (PostgreSQL)",
+      "Group": "Servers",
+      "Host": "postgres",
+      "Port": 5432,
+      "MaintenanceDB": "aura_coffee",
+      "Username": "aura_user",
+      "SSLMode": "prefer"
+    }
+  }
+}

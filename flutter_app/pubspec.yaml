@@ -1,0 +1,36 @@
+name: aura_coffee
+description: AURA COFFEE — Premium Specialty Coffee App (Flutter + Django REST Framework + SQLite)
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.4.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_riverpod: ^2.5.1
+  dio: ^5.7.0
+  google_fonts: ^6.2.1
+  flutter_animate: ^4.5.0
+  lottie: ^3.1.2
+  cached_network_image: ^3.4.1
+  flutter_secure_storage: ^9.2.2
+  web_socket_channel: ^3.0.1
+  intl: ^0.19.0
+  curved_navigation_bar: ^1.0.6
+  qr_flutter: ^4.1.0
+  url_launcher: ^6.3.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+    - assets/lottie/
+  shaders:
+    - shaders/aura_flow.frag
